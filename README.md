@@ -2,6 +2,10 @@
 
 Circle Tank is a desktop ecosystem simulation. Configure organisms and their genetics, observe populations evolve, and review experiment results.
 
+## More information
+
+[Circle Tank | Bert Jerred](https://bertjerred.com/apps/circle-tank)
+
 ## Development
 
 ### Requirements
