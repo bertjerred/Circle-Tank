@@ -1,0 +1,241 @@
+/* --- LAB BENCH UI STYLES --- */
+.lab-bench {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0a0f1a;
+  color: #e0e6f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-y: auto;
+}
+
+/* Dashboard Layout */
+.setup-dashboard {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.dashboard-left {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.lab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid #2a3040;
+}
+
+.lab-header h1 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #818cf8;
+}
+
+.setup-legend {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #2a3040;
+  border-radius: 10px;
+  padding: 15px 20px;
+  font-size: 0.75rem;
+  color: #a0abbf;
+  line-height: 1.6;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.setup-legend strong { color: #e0e6f0; }
+.setup-legend .warning { 
+  color: #ff8a8a; 
+  margin-top: 10px; 
+  display: block; 
+  font-style: italic; 
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 8px;
+}
+
+/* Compact Governance Panel */
+.governance-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  background: rgba(99, 102, 241, 0.05);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  border-radius: 10px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.governance-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.governance-group label {
+  font-size: 0.8rem;
+  color: #818cf8;
+  display: flex;
+  justify-content: space-between;
+}
+
+.governance-group label span {
+  color: #e0e6f0;
+  font-family: monospace;
+}
+
+.governance-desc {
+  font-size: 0.65rem;
+  color: #5a6b8c;
+  font-style: italic;
+  min-height: 2.5em;
+  line-height: 1.2;
+}
+
+/* Environment Toggle */
+.env-toggle-group {
+  display: flex;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 6px;
+  padding: 3px;
+  gap: 3px;
+  border: 1px solid #1a202c;
+}
+
+.env-btn {
+  flex: 1;
+  background: transparent;
+  color: #5a6b8c;
+  padding: 6px;
+  font-size: 0.7rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.env-btn.active.primordial { background: #10b981; color: white; }
+.env-btn.active.pristine { background: #3b82f6; color: white; }
+
+.capacity-meter {
+  font-size: 0.85rem;
+  color: #a0abbf;
+  margin-top: 5px;
+}
+
+.capacity-warning { color: #ff6b6b; font-weight: bold; }
+
+/* Dashboard Species Grid */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.species-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #2a3040;
+  border-radius: 10px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.preview-window {
+  width: 60px;
+  height: 60px;
+  background: #050a14;
+  border-radius: 50%;
+  border: 2px solid #2a3040;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 8px;
+}
+
+.controls label {
+  font-size: 0.75rem;
+  color: #a0abbf;
+  display: flex;
+  justify-content: space-between;
+}
+
+.action-bar { display: flex; gap: 10px; }
+
+.inoculate-btn { 
+  font-size: 0.9rem; 
+  padding: 10px 20px; 
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.inoculate-btn:hover:not(:disabled) { transform: scale(1.05); filter: brightness(1.1); }
+.inoculate-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.secondary {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #2a3040;
+  color: #e0e6f0;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.secondary:hover:not(:disabled) { background: rgba(255, 255, 255, 0.1); }
+
+.genetic-overrides {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.color-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.color-group label {
+  font-size: 0.65rem;
+}
+
+.color-group input[type="color"] {
+  width: 100%;
+  height: 25px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}

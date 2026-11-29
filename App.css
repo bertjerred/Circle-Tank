@@ -1,0 +1,45 @@
+@import './styles/Setup.css';
+@import './styles/Running.css';
+@import './styles/Report.css';
+
+/* Reset the default browser styling */
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #050a14; /* Original Deep Tank */
+  overflow: hidden; 
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.tank-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative; 
+}
+
+.mission-font {
+  font-family: system-ui, -apple-system, sans-serif;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  font-weight: bold !important;
+}
+
+/* Scrollbar styling for a premium look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}

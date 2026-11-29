@@ -1,0 +1,10 @@
+node_modules/
+dist/
+snapshots/
+src-tauri/target/
+.vite/
+*.log
+*.bak
+.env
+.env.*
+!.env.example
